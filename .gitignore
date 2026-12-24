@@ -1,0 +1,6 @@
+obj_dir/
+programs/
+__pycache__/
+*.vcd
+*.dat
+*.log
